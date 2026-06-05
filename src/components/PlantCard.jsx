@@ -7,7 +7,11 @@ function PlantCard() {
       <h4>{"plant name"}</h4>
       <p>Price: {"plant price"}</p>
       {true ? (
-        <button className="primary">In Stock</button>
+        <button 
+        className="primary">In Stock
+        onClick={() => onToggleSoldOut(plant)}
+        </button>
+
       ) : (
         <button>Out of Stock</button>
       )}
@@ -16,3 +20,4 @@ function PlantCard() {
 }
 
 export default PlantCard;
+

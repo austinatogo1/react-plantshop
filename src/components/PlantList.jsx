@@ -1,14 +1,14 @@
 import React from "react";
 import PlantCard from "./PlantCard";
-
-function PlantList({ plants, onToggleSoldOut }) {
+ 
+function PlantList({ plants, onUpdatePlant }) {
   return (
     <ul className="cards">
       {plants.map((plant) => (
         <PlantCard
           key={plant.id}
           plant={plant}
-          onToggleSoldOut={onToggleSoldOut}
+          onUpdatePlant={onUpdatePlant}
         />
       ))}
     </ul>
@@ -16,3 +16,4 @@ function PlantList({ plants, onToggleSoldOut }) {
 }
  
 export default PlantList;
+ 
